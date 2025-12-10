@@ -1,0 +1,2 @@
+# adapteducate
+platataforma de educacíon
